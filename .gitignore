@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+._*
+# editors
+.vscode/
+*.swp
+# Blender saves / backups (keep the .blend files out of the website repo)
+*.blend
+*.blend1
+# local notes
+*.log
